@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmony - Lecteur de musique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-music"></i> Harmony</h1>
+            <p>Lecteur de musique minimaliste et élégant</p>
+        </header>
+        
+        <main class="player-container">
+            <div class="now-playing">
+                <div class="album-art">
+                    <img id="currentAlbumArt" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Album Art">
+                </div>
+                <div class="track-info">
+                    <h2 id="currentTitle">Nuit d'été</h2>
+                    <h3 id="currentArtist">Clara Luna</h3>
+                    
+                    <div class="progress-area">
+                        <div class="progress-bar" id="progress-bar">
+                            <div class="progress" id="progress"></div>
+                        </div>
+                        <div class="timer">
+                            <span id="current-time">0:00</span>
+                            <span id="duration">0:00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <div class="volume-slider" id="volume-slider">
+                            <div class="volume-percent" id="volume-percent"></div>
+                        </div>
+                        <span id="volume-value">70%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button class="control-btn" id="prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                
+                <button class="control-btn play-pause" id="play-pause-btn">
+                    <i class="fas fa-play" id="play-pause-icon"></i>
+                </button>
+                
+                <button class="control-btn" id="next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+            </div>
+            
+            <div class="playlist">
+                <h3><i class="fas fa-list"></i> Playlist</h3>
+                <div id="playlist-tracks">
+                    <!-- Les pistes seront ajoutées ici par JavaScript -->
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Harmony &copy; 2023 - Lecteur de musique développé avec HTML, CSS et JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
